@@ -30,19 +30,19 @@
   },
   "dependencies": {
     "@fontsource-variable/montserrat": "^5.3.1",
-    "astro": "^7.4.14",
+    "astro": "^7.5.1",
     "astro-icon": "^1.2.0",
     "sharp": "0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@biomejs/biome": "2.6.10",
-    "@iconify-json/lucide": "^1.2.165",
-    "@iconify-json/simple-icons": "^1.2.106",
-    "@pandacss/dev": "^2.6.0",
-    "@pandacss/postcss": "^2.6.0",
-    "@pandacss/preset-base": "^2.6.0",
-    "@playwright/test": "1.65.2",
+    "@biomejs/biome": "2.6.11",
+    "@iconify-json/lucide": "^1.2.166",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@pandacss/dev": "^2.7.0",
+    "@pandacss/postcss": "^2.7.0",
+    "@pandacss/preset-base": "^2.7.0",
+    "@playwright/test": "1.66.0",
     "typescript": "6.0.3"
   },
   "license": "ISC"
